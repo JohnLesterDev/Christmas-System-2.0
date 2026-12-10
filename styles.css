@@ -361,11 +361,16 @@
         aspect-ratio: 9 / 16;
         border-radius: 24px;
         border-inline: 2px solid #d6f1ff66;
+        background: #092b43;
       }
 
       canvas {
-        object-fit: cover;
-        object-position: 25% center;
+        position: absolute;
+        top: 50%;
+        left: -25%;
+        width: 250%;
+        height: auto;
+        transform: translateY(-50%);
       }
     }
 
